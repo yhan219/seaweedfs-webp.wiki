@@ -2,7 +2,7 @@
 
 ----------
 
-[中文文档](README_CN.md)
+[中文文档](HOME_CN.md)
 
 Based on `docker` with `golang` expand [seaweedfs](https://github.com/chrislusf/seaweedfs) implementation convert to webp images
 
